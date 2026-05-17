@@ -1,4 +1,4 @@
-# @appneural/plugin-rank
+# @appneural/cli-plugin-rank
 
 plugin-rank plugin for APPNEURAL CLI
 
